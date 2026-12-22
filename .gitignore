@@ -1,0 +1,18 @@
+# Unity
+/Library/
+/Temp/
+/Obj/
+/Logs/
+/UserSettings/
+/MemoryCaptures/
+/Recordings/
+*.csproj
+*.sln
+*.user
+.vs/
+.idea/
+
+# builds go to GitHub Releases
+/Build/
+/Builds/
+/Screenshots/

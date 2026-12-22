@@ -1,0 +1,20 @@
+{
+  "name": "com.hgsoft.unity.blocks",
+  "version": "0.9.0",
+  "displayName": "UniBlocks",
+  "description": "엔트리 스타일 블록으로 MonoBehaviour C# 스크립트를 만들고, 기존 C# 스크립트를 블록으로 불러옵니다.",
+  "unity": "2021.3",
+  "author": {
+    "name": "HGSoft"
+  },
+  "dependencies": {
+    "com.unity.modules.physics": "1.0.0",
+    "com.unity.modules.physics2d": "1.0.0",
+    "com.unity.modules.animation": "1.0.0",
+    "com.unity.modules.audio": "1.0.0",
+    "com.unity.modules.uielements": "1.0.0",
+    "com.unity.modules.jsonserialize": "1.0.0",
+    "com.unity.modules.unitywebrequest": "1.0.0",
+    "com.unity.modules.androidjni": "1.0.0"
+  }
+}

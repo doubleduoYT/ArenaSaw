@@ -1,0 +1,121 @@
+.remote-root { flex-grow: 1; background-color: rgb(241, 243, 246); color: rgb(40, 44, 52); font-size: 15px; }
+.r-page { flex-grow: 1; padding: 16px 24px; }
+.r-card { align-self: center; width: 560px; max-width: 100%; margin-top: 30px; padding: 22px; background-color: white; border-radius: 12px; }
+.r-title { font-size: 22px; -unity-font-style: bold; color: rgb(30, 34, 42); margin-right: 10px; }
+.r-sub { color: rgb(120, 126, 138); font-size: 13px; }
+.r-help { white-space: normal; color: rgb(100, 106, 118); margin: 8px 0 14px 0; font-size: 14px; }
+.r-error { white-space: normal; color: rgb(200, 50, 40); margin: 6px 0; font-size: 14px; }
+.r-field { flex-direction: column; margin: 0 0 12px 0; }
+.r-field > .unity-label { margin-bottom: 4px; font-size: 13px; color: rgb(90, 96, 108); }
+.r-field .unity-base-text-field__input, .r-search .unity-base-text-field__input {
+    height: 42px; font-size: 16px; padding: 0 10px; background-color: rgb(248, 249, 251);
+    color: rgb(30, 34, 42); border-color: rgb(205, 210, 220); border-radius: 6px;
+}
+.r-btn {
+    height: 42px; padding: 0 16px; margin: 0 0 0 8px; font-size: 15px; border-radius: 6px;
+    border-width: 1px; border-color: rgb(206, 211, 219); background-color: white; color: rgb(50, 55, 65);
+}
+.r-btn.primary { background-color: rgb(46, 125, 246); border-color: rgb(46, 125, 246); color: white; }
+.r-card .r-btn { margin: 8px 0 0 0; }
+.r-head { flex-direction: row; align-items: center; margin-bottom: 12px; }
+.r-search { margin: 0 0 10px 0; }
+.r-list { flex-grow: 1; background-color: white; border-radius: 8px; }
+.r-file { flex-direction: row; align-items: center; padding: 0 14px; border-bottom-width: 1px; border-color: rgb(236, 238, 242); height: 46px; }
+.r-file:hover { background-color: rgb(236, 242, 252); }
+.r-file-name { font-size: 16px; color: rgb(30, 34, 42); margin-right: 12px; }
+.r-file-dir { font-size: 13px; color: rgb(130, 136, 148); overflow: hidden; flex-shrink: 1; }
+.r-section { font-size: 13px; -unity-font-style: bold; color: rgb(90, 96, 108); margin: 6px 0 6px 0; }
+.r-servers { margin-bottom: 14px; border-radius: 8px; border-width: 1px; border-color: rgb(225, 228, 235); }
+.r-server { flex-direction: row; align-items: center; padding: 6px 8px 6px 12px; border-bottom-width: 1px; border-color: rgb(236, 238, 242); min-height: 52px; }
+.r-server-info { flex-grow: 1; flex-shrink: 1; overflow: hidden; }
+.r-server-info:hover { opacity: 0.75; }
+.r-card .r-server .r-btn { margin: 0 0 0 8px; }
+.r-search { flex-direction: row; align-items: center; }
+.r-search > .unity-label { min-width: 0; margin-right: 10px; font-size: 14px; color: rgb(90, 96, 108); }
+.r-search > .unity-base-text-field__input { flex-grow: 1; }
+
+/* ===== dark theme ===== */
+.remote-root.dark { background-color: rgb(30, 32, 37); color: rgb(220, 224, 232); }
+.remote-root.dark .r-card { background-color: rgb(40, 43, 50); }
+.remote-root.dark .r-title { color: rgb(235, 238, 244); }
+.remote-root.dark .r-sub { color: rgb(150, 156, 168); }
+.remote-root.dark .r-help { color: rgb(170, 176, 188); }
+.remote-root.dark .r-error { color: rgb(250, 110, 100); }
+.remote-root.dark .r-field > .unity-label, .remote-root.dark .r-search > .unity-label { color: rgb(170, 176, 188); }
+.remote-root.dark .r-field .unity-base-text-field__input, .remote-root.dark .r-search .unity-base-text-field__input {
+    background-color: rgb(30, 32, 38); color: rgb(230, 233, 240); border-color: rgb(70, 75, 86);
+}
+.remote-root.dark .r-btn { background-color: rgb(52, 56, 65); border-color: rgb(70, 75, 86); color: rgb(225, 228, 235); }
+.remote-root.dark .r-btn.primary { background-color: rgb(46, 125, 246); border-color: rgb(46, 125, 246); color: white; }
+.remote-root.dark .r-list { background-color: rgb(40, 43, 50); }
+.remote-root.dark .r-file { border-color: rgb(52, 56, 64); }
+.remote-root.dark .r-file:hover { background-color: rgb(45, 55, 75); }
+.remote-root.dark .r-file-name { color: rgb(230, 233, 240); }
+.remote-root.dark .r-file-dir { color: rgb(140, 146, 158); }
+.remote-root.dark .r-section { color: rgb(170, 176, 188); }
+.remote-root.dark .r-servers { border-color: rgb(62, 66, 76); }
+.remote-root.dark .r-server { border-color: rgb(52, 56, 64); }
+
+/* ===== run view ===== */
+.run { flex-direction: column; }
+.run-bar { flex-direction: row; align-items: center; padding: 8px 12px; flex-shrink: 0; }
+.run-bar .r-btn { margin: 0 0 0 8px; }
+.run-title { font-size: 18px; -unity-font-style: bold; margin: 0 12px; }
+.run-state { font-size: 13px; color: rgb(110, 116, 128); margin-right: 10px; }
+.run-fps { font-size: 13px; color: rgb(130, 136, 148); }
+.run-body { flex-grow: 1; flex-direction: row; }
+.run-viewport { flex-grow: 1; background-color: rgb(12, 13, 16); margin: 0 12px 12px 12px; border-radius: 8px; overflow: hidden; }
+.run-image { position: absolute; left: 0; top: 0; right: 0; bottom: 0; }
+.run-placeholder { position: absolute; left: 0; right: 0; top: 45%; -unity-text-align: middle-center; color: rgb(190, 196, 208); font-size: 16px; white-space: normal; }
+.run-controls { position: absolute; left: 0; top: 0; right: 0; bottom: 0; flex-direction: row; }
+.run-stick-zone { width: 40%; height: 100%; }
+.run-stick-base { position: absolute; width: 140px; height: 140px; border-radius: 70px; background-color: rgba(255, 255, 255, 0.12); border-width: 2px; border-color: rgba(255, 255, 255, 0.35); }
+.run-stick-knob { position: absolute; width: 56px; height: 56px; border-radius: 28px; background-color: rgba(255, 255, 255, 0.55); }
+.run-look-zone { flex-grow: 1; height: 100%; }
+.run-look-hint { position: absolute; top: 12px; right: 14px; color: rgba(255, 255, 255, 0.45); font-size: 12px; }
+.run-buttons { position: absolute; right: 18px; bottom: 18px; flex-direction: row; align-items: flex-end; }
+.run-pad-button { width: 84px; height: 84px; border-radius: 42px; margin-left: 14px; background-color: rgba(255, 255, 255, 0.16); border-width: 2px; border-color: rgba(255, 255, 255, 0.4); align-items: center; justify-content: center; }
+.run-pad-button.on { background-color: rgba(46, 125, 246, 0.7); border-color: rgb(120, 175, 255); }
+.run-pad-label { color: white; font-size: 15px; -unity-font-style: bold; }
+.run-log { width: 40%; flex-shrink: 0; margin: 0 12px 12px 0; background-color: white; border-radius: 8px; }
+.run-log-head { flex-direction: row; align-items: center; padding: 6px 10px; border-bottom-width: 1px; border-color: rgb(230, 233, 238); }
+.run-log-title { font-size: 14px; -unity-font-style: bold; }
+.run-log-list { flex-grow: 1; }
+.run-log-row { padding: 6px 10px; border-bottom-width: 1px; border-color: rgb(238, 240, 244); }
+.run-log-row.warning { background-color: rgb(255, 249, 230); }
+.run-log-row.error { background-color: rgb(255, 238, 236); }
+.run-log-msg { white-space: normal; font-size: 13px; }
+.run-log-row.error .run-log-msg { color: rgb(190, 40, 30); }
+.run-log-row.warning .run-log-msg { color: rgb(150, 100, 0); }
+.run-log-detail { white-space: normal; font-size: 11px; color: rgb(110, 116, 128); margin-top: 4px; }
+.run-log-open { margin: 6px 0 0 0; height: 34px; align-self: flex-start; }
+
+/* ===== build view ===== */
+.build-card { padding: 16px; background-color: white; border-radius: 8px; margin-bottom: 12px; }
+.build-state { font-size: 17px; -unity-font-style: bold; margin-bottom: 4px; }
+.build-state.good { color: rgb(30, 140, 70); }
+.build-state.bad { color: rgb(200, 50, 40); }
+.build-state.busy { color: rgb(200, 130, 0); }
+.build-progress { height: 12px; border-radius: 4px; background-color: rgb(230, 233, 238); margin: 8px 0; overflow: hidden; }
+.build-progress-fill { height: 100%; width: 0; background-color: rgb(46, 125, 246); border-radius: 6px; }
+.build-progress-text { font-size: 14px; color: rgb(70, 76, 88); margin: 0 0 8px 0; white-space: normal; }
+.build-card .r-btn { margin: 8px 0; align-self: flex-start; }
+.build-log-title { font-size: 14px; -unity-font-style: bold; margin: 4px 0 6px 0; }
+.build-log { flex-grow: 1; background-color: rgb(30, 32, 38); border-radius: 8px; padding: 6px 10px; }
+.build-log-row { font-size: 12px; color: rgb(205, 210, 220); white-space: normal; }
+.build-log-row.warning { color: rgb(240, 190, 80); }
+.build-log-row.error { color: rgb(255, 120, 110); }
+
+.remote-root.dark .run-state, .remote-root.dark .run-fps { color: rgb(150, 156, 168); }
+.remote-root.dark .run-log, .remote-root.dark .build-card { background-color: rgb(40, 43, 50); }
+.remote-root.dark .run-log-head { border-color: rgb(58, 62, 72); }
+.remote-root.dark .run-log-row { border-color: rgb(50, 54, 62); }
+.remote-root.dark .run-log-row.warning { background-color: rgb(60, 52, 28); }
+.remote-root.dark .run-log-row.error { background-color: rgb(70, 34, 32); }
+.remote-root.dark .run-log-row.error .run-log-msg { color: rgb(255, 130, 120); }
+.remote-root.dark .run-log-row.warning .run-log-msg { color: rgb(240, 195, 90); }
+.remote-root.dark .run-log-detail { color: rgb(150, 156, 168); }
+.remote-root.dark .build-progress { background-color: rgb(58, 62, 72); }
+.remote-root.dark .build-progress-text { color: rgb(190, 196, 208); }
+.remote-root.dark .build-state.good { color: rgb(90, 205, 125); }
+.remote-root.dark .build-state.bad { color: rgb(250, 105, 95); }

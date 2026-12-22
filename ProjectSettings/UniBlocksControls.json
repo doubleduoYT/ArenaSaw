@@ -1,0 +1,11 @@
+{
+    "stick": true,
+    "look": true,
+    "buttons": [
+        { "id": "jump", "label": "", "toggle": false },
+        { "id": "crouch", "label": "", "toggle": false },
+        { "id": "dash", "label": "", "toggle": false },
+        { "id": "sprint", "label": "", "toggle": true },
+        { "id": "ragdoll", "label": "", "toggle": false }
+    ]
+}

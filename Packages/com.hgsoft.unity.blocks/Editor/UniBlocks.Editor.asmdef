@@ -1,0 +1,9 @@
+{
+  "name": "UniBlocks.Editor",
+  "rootNamespace": "UniBlocks",
+  "references": ["UniBlocks", "UniBlocks.RemoteInput"],
+  "includePlatforms": ["Editor"],
+  "excludePlatforms": [],
+  "allowUnsafeCode": false,
+  "autoReferenced": true
+}

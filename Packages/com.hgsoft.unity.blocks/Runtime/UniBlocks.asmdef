@@ -1,0 +1,10 @@
+{
+  "name": "UniBlocks",
+  "rootNamespace": "UniBlocks",
+  "references": [],
+  "includePlatforms": [],
+  "excludePlatforms": [],
+  "allowUnsafeCode": false,
+  "autoReferenced": true,
+  "defineConstraints": ["UNITY_EDITOR || UNIBLOCKS_RUNTIME"]
+}
